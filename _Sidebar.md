@@ -1,5 +1,5 @@
 * 读者api
-  * [博文排序参照](https://github.com/DuanJiaNing/BlogSystem/wiki/Test-Page)
+  * [博文排序参照](https://github.com/DuanJiaNing/BlogSystem/wiki/%E5%8D%9A%E6%96%87%E6%8E%92%E5%BA%8F%E4%BE%9D%E6%8D%AE)
   * 博文操作
   * 博文检索
 
